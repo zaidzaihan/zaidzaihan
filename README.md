@@ -4,7 +4,7 @@
 
 Full-stack software engineer in Malaysia. I build the whole thing: backend, web, mobile, and the hardware it talks to.
 
-Right now I'm the sole architect and primary engineer of a restaurant point-of-sale platform: a NestJS API, a React dashboard, QR table ordering, and a Flutter POS that keeps selling when the internet drops.
+Right now I'm building a restaurant point-of-sale platform: a NestJS API, a React dashboard, QR table ordering, and a Flutter POS that keeps selling when the internet drops.
 
 **Things I've made**
 
